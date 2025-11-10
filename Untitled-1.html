@@ -1,48 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
     <head>
-        <title>xo</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>مراكز التدريب في الأردن</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="XO.CSS">
     </head>
     <body>
-       <div class="left"> <h1 >player 1 <img src="images.png" class="h1"></h1>
-        <h1 > player 2 <img src="O_Letter_LZNQBD.jpg" class="h2"></h1></div> 
-        <div class ="right"> <table class="table">
-           <tr style="text-align: center;" >
-               <th id="c11" > <button type="button" hidden ></button><p>x</p></th>
-                <th id="c12"><button type="button" hidden></button><p>o</p></th>
-                <th id="c13"> <button type="button" hidden></button><p>x</p></th>
-                <th id="c14"> <button type="button" hidden></button><p>o</p></th>
-            </tr>
-            <tr class="row2"style="text-align: center;" >
-                <td id="c21"> <button type="button" hidden></button><p>x</p></td>
-                <td id="c22"> <button type="button" hidden></button><p>o</p></td>
-                <td id="c23"> <button type="button" hidden></button><p>x</p></td>
-                <td id="c24"> <button type="button" hidden></button><p>o</p></td>
-            </tr>
-            <tr class="row3"style="text-align: center;">
-                <td id="c31"><button type="button" hidden></button><p>x</p></td>
-                <td id="c32"><button type="button" hidden></button><p>o</p></td>
-                <td id="c33"><button type="button" hidden></button><p>x</p></td>
-                <td id="c34"><button type="button" hidden></button><p>o</p></td>
-            </tr>
-            <tr class="row4"style="text-align: center;">
-                <td id="c41"><button type="button" hidden></button><p>x</p></td>
-                <td id="c42"><button type="button" hidden></button><p>o</p></td>
-                <td id="c43"><button type="button" hidden></button><p>x</p></td>
-                <td id="c44"><button type="button" hidden></button><p>o</p></td>
-            </tr>
-
-
-
-
-        </table>
-    </div>
-    
-
-
-
-
-
+        <section class="training-section">
+            <div class="training-section__inner">
+                <div class="section-preamble">
+                    <div class="section-pill">
+                        <span class="pill-icon">📍</span>
+                        <span>مراكز التدريب في الأردن</span>
+                    </div>
+                    <h1>استكشف المراكز في المملكة الأردنية الهاشمية</h1>
+                    <p>اكتشف أكثر من ٣٠ مركز تدريب معتمد في ٨ محافظات أردنية مع أفضل المدربين المعتمدين.</p>
+                </div>
+                <div class="section-content">
+                    <aside class="filters-card">
+                        <div class="filters-card__header">
+                            <div>
+                                <h2>اختر المكان المناسب لديك للتعلم الآن</h2>
+                                <p>اختر المحافظة والمسار التدريبي الذي ترغب به.</p>
+                            </div>
+                            <button class="filters-card__menu" aria-label="إظهار المزيد">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </button>
+                        </div>
+                        <div class="filters-card__controls">
+                            <label class="control-group">
+                                <span class="control-label">اختر المحافظة</span>
+                                <select>
+                                    <option>عمان</option>
+                                    <option>إربد</option>
+                                    <option>الزرقاء</option>
+                                    <option>العقبة</option>
+                                </select>
+                            </label>
+                            <label class="control-group">
+                                <span class="control-label">اختر المسار التدريبي</span>
+                                <select>
+                                    <option>التقنية والتكنولوجيا</option>
+                                    <option>الأعمال والريادة</option>
+                                    <option>اللغة والثقافة</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="available-governorates">
+                            <div class="available-governorates__header">
+                                <h3>المحافظات المتاحة</h3>
+                                <span class="list-icon">📋</span>
+                            </div>
+                            <ul>
+                                <li>
+                                    <span class="badge">٤٥ دورة</span>
+                                    <div class="details">
+                                        <strong>عمان</strong>
+                                        <span>العاصمة · مركز الأعمال والتكنولوجيا</span>
+                                    </div>
+                                    <button type="button">استكشف مراكز عمان</button>
+                                </li>
+                                <li>
+                                    <span class="badge">٢٨ دورة</span>
+                                    <div class="details">
+                                        <strong>إربد</strong>
+                                        <span>مدينة الثقافة والتعليم</span>
+                                    </div>
+                                    <button type="button">استكشف مراكز إربد</button>
+                                </li>
+                                <li>
+                                    <span class="badge">٢٢ دورة</span>
+                                    <div class="details">
+                                        <strong>الزرقاء</strong>
+                                        <span>المدينة الصناعية</span>
+                                    </div>
+                                    <button type="button">استكشف مراكز الزرقاء</button>
+                                </li>
+                                <li>
+                                    <span class="badge">١٨ دورة</span>
+                                    <div class="details">
+                                        <strong>العقبة</strong>
+                                        <span>الواجهة البحرية للأردن</span>
+                                    </div>
+                                    <button type="button">استكشف مراكز العقبة</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </aside>
+                    <div class="map-card">
+                        <div class="map-card__header">
+                            <span>الخريطة التفاعلية</span>
+                            <div class="legend">
+                                <span class="legend-dot"></span>
+                                <span>المراكز التدريبية</span>
+                            </div>
+                        </div>
+                        <div class="map-card__body">
+                            <svg class="jordan-map" viewBox="0 0 320 420" role="img" aria-label="خريطة الأردن">
+                                <defs>
+                                    <linearGradient id="mapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#5a8ed6"/>
+                                        <stop offset="100%" stop-color="#1f4f9e"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M232 30L300 10 310 90 280 190 310 310 240 410 60 360 20 210 40 140 10 80 90 30 180 10z" fill="url(#mapGradient)"/>
+                            </svg>
+                            <div class="map-markers">
+                                <button type="button" class="map-marker" style="top:22%;right:32%;">١٤</button>
+                                <button type="button" class="map-marker" style="top:40%;right:40%;">١٢</button>
+                                <button type="button" class="map-marker" style="top:55%;right:28%;">٨</button>
+                                <button type="button" class="map-marker" style="top:62%;right:12%;">٦</button>
+                                <button type="button" class="map-marker" style="top:35%;right:18%;">١٠</button>
+                                <button type="button" class="map-marker" style="top:18%;right:12%;">٧</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </body>
 </html>
